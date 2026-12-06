@@ -1,0 +1,78 @@
+
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="SoheilApp.MainPage"
+    BackgroundColor="#101010"
+    Title="Soheil">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="22" Spacing="20">
+
+            <Label
+                Text="𓆰 𝒮𝑜𝒽𝑒𝒾𝓁 𓆪"
+                TextColor="#D4AF37"
+                FontSize="30"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                Margin="0,25,0,0" />
+
+            <Label
+                Text="مدیریت کارهای روزانه"
+                TextColor="White"
+                FontSize="22"
+                HorizontalOptions="Center" />
+
+            <Label
+                Text="به برنامه خودت خوش آمدی!"
+                TextColor="#AAAAAA"
+                FontSize="14"
+                HorizontalOptions="Center" />
+
+            <Border
+                BackgroundColor="#202020"
+                Stroke="#D4AF37"
+                StrokeThickness="1"
+                Padding="18"
+                StrokeShape="RoundRectangle 18">
+
+                <VerticalStackLayout Spacing="14">
+
+                    <Label
+                        Text="افزودن کار جدید"
+                        TextColor="#D4AF37"
+                        FontSize="19"
+                        FontAttributes="Bold" />
+
+                    <Entry
+                        x:Name="TaskEntry"
+                        Placeholder="مثلاً مطالعه برنامه‌نویسی..."
+                        PlaceholderColor="#888888"
+                        TextColor="White"
+                        BackgroundColor="#303030" />
+
+                    <Button
+                        Text="＋ افزودن کار"
+                        BackgroundColor="#D4AF37"
+                        TextColor="Black"
+                        CornerRadius="12" />
+
+                </VerticalStackLayout>
+            </Border>
+
+            <Label
+                Text="کارهای من"
+                TextColor="#D4AF37"
+                FontSize="22"
+                FontAttributes="Bold" />
+
+            <Label
+                Text="هنوز کاری اضافه نکرده‌ای."
+                TextColor="#AAAAAA"
+                FontSize="15" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
