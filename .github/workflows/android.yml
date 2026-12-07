@@ -1,0 +1,33 @@
+
+name: Build Soheil Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Get source code
+        uses: actions/checkout@v4
+
+      - name: Install .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 9.0.x
+
+      - name: Install MAUI Android
+        run: dotnet workload install maui-android
+
+      - name: Build APK
+        run: dotnet publish SoheilApp.csproj -f net9.0-android -c Release -p:AndroidPackageFormat=apk
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: SoheilApp-APK
+          path: bin/Release/net9.0-android/publish/*.apk
