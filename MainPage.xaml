@@ -4,40 +4,70 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     x:Class="SoheilApp.MainPage"
     BackgroundColor="#101010"
-    Title="Soheil">
+    Title="Soheil App">
 
     <ScrollView>
-        <VerticalStackLayout Padding="22" Spacing="20">
+        <VerticalStackLayout Padding="22" Spacing="22">
 
             <Label
                 Text="𓆰 𝒮𝑜𝒽𝑒𝒾𝓁 𓆪"
+                FontSize="34"
                 TextColor="#D4AF37"
-                FontSize="30"
-                HorizontalOptions="Center" />
+                HorizontalOptions="Center"
+                Margin="0,35,0,0"/>
 
             <Label
                 Text="مدیریت کارهای روزانه"
+                FontSize="23"
                 TextColor="White"
-                FontSize="22"
-                HorizontalOptions="Center" />
+                HorizontalOptions="Center"/>
 
-            <Entry
-                x:Name="TaskEntry"
-                Placeholder="نام کار جدید..."
-                TextColor="White" />
+            <Frame
+                BackgroundColor="#202020"
+                BorderColor="#D4AF37"
+                CornerRadius="18"
+                Padding="18">
 
-            <Button
-                Text="＋ افزودن کار"
-                BackgroundColor="#D4AF37"
-                TextColor="Black"
-                CornerRadius="12" />
+                <VerticalStackLayout Spacing="15">
+
+                    <Label
+                        Text="برنامه امروز من"
+                        FontSize="21"
+                        TextColor="#D4AF37"
+                        HorizontalOptions="Center"/>
+
+                    <Entry
+                        x:Name="TaskEntry"
+                        Placeholder="کار جدید را بنویس..."
+                        PlaceholderColor="Gray"
+                        TextColor="White"
+                        BackgroundColor="#303030"/>
+
+                    <Button
+                        Text="＋ افزودن کار"
+                        BackgroundColor="#D4AF37"
+                        TextColor="Black"
+                        CornerRadius="12"
+                        Clicked="AddTask_Clicked"/>
+
+                </VerticalStackLayout>
+            </Frame>
 
             <Label
                 Text="کارهای من"
-                TextColor="#D4AF37"
-                FontSize="22" />
+                FontSize="23"
+                TextColor="#D4AF37"/>
+
+            <VerticalStackLayout
+                x:Name="TaskList"
+                Spacing="12"/>
+
+            <Label
+                Text="ساخته شده با 𓆰 𝒮𝑜𝒽𝑒𝒾𝓁 𓆪"
+                TextColor="Gray"
+                HorizontalOptions="Center"
+                Margin="0,30,0,10"/>
 
         </VerticalStackLayout>
     </ScrollView>
-
 </ContentPage>
